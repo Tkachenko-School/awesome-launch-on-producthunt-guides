@@ -28,4 +28,6 @@ https://hackernoon.com/https-medium-com-p-producthuntlaunch-programguide-panks-c
 #### Coda Templates
 - https://coda.io/t/Guide-to-dominating-Product-Hunt_tNksZ5cl8Zp
 - https://coda.io/t/Betterments-Launch-Marketing-Template_tskehujftcc
-- 
+-
+
+- [Product Hunt Launch Playbook: The Definitive Guide (30x #1 Winner)](https://github.com/Gingiris/gingiris-launch) — Open-source, battle-tested playbook covering complete launch strategy, timeline, KOL outreach, UGC growth. Real case studies from Manus & Devin launches. Multilingual (EN/CN/JP/KR).
